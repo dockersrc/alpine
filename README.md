@@ -97,7 +97,7 @@ Pass these with `docker run -e` or compose `environment`. Files in
 | Variable | Default | Effect |
 |----------|---------|--------|
 | `TZ` | `America/New_York` | time zone, applied on first start |
-| `LANG` | `en_US.UTF-8` | locale; `LC_ALL` follows it |
+| `LANG` | `C.UTF-8` | locale; `LC_ALL` follows it |
 | `ENTRYPOINT_MESSAGE` | `yes` | `no` silences the startup lines |
 | `DEBUGGER` | unset | `on` enables script tracing |
 | `DEBUGGER_OPTIONS` | unset | extra `set` flags when debugging |
